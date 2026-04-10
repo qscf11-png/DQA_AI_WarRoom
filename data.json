@@ -1,0 +1,683 @@
+{
+  "DQPM": {
+    "color": "#00f2ff",
+    "tasks": [
+      {
+        "id": "dqpm_1",
+        "title": "專案測試計畫擬定、評估環境制演與治具需求",
+        "category": "1. 主要工作項目",
+        "evaluation": "半自動",
+        "reason": "1.初步測試計畫可透過工具提供\r\r\n2.涉及跨部門溝通討論、經驗判斷與市場解讀，無法用程式取代。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": "40%",
+          "benefit_cost": "N/A",
+          "error_rate": "降低跨部門溝通誤差"
+        },
+        "tools": [
+          {
+            "name": "DQA簡要時程評估(Gino)",
+            "benefit": "可快速提供產品初期時程 for 專案團隊",
+            "status": "開發中",
+            "usage": "",
+            "progress": [],
+            "attachments": []
+          }
+        ]
+      },
+      {
+        "id": "dqpm_2",
+        "title": "專案會議與客戶溝通",
+        "category": "1. 主要工作項目",
+        "evaluation": "維持人工",
+        "reason": "需要工程專業判斷、風險評估與溝通技巧。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "dqpm_3",
+        "title": "資源與時程管理、DVT 體驗時程掌控",
+        "category": "1. 主要工作項目",
+        "evaluation": "低效益",
+        "reason": "研發階段變數極大，需動態協調，系統全自動排程易失效，建議維持模板化輔助即可。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "dqpm_4",
+        "title": "產出 DVT Result",
+        "category": "2. 文件與報告產出",
+        "evaluation": "高效益可開發",
+        "reason": "需要進行重工修改內容，看起來可開發工具將DVT Plan的Result填入並上傳到PDM上。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": "60%",
+          "benefit_cost": "N/A",
+          "error_rate": "降低報告排版錯誤 80%"
+        },
+        "tools": []
+      },
+      {
+        "id": "dqpm_5",
+        "title": "產出 正式 QA Report",
+        "category": "2. 文件與報告產出",
+        "evaluation": "高效益可開發",
+        "reason": "目前已有Jira自動化產出報告(60068部分)，後續還可優化是每份 Execution 報告的合併。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": "60%",
+          "benefit_cost": "N/A",
+          "error_rate": "降低報告排版錯誤 80%"
+        },
+        "tools": []
+      },
+      {
+        "id": "dqpm_6",
+        "title": "產出 Lesson Learnt 等",
+        "category": "2. 文件與報告產出",
+        "evaluation": "維持人工",
+        "reason": "設計百百種，不易將各種狀況都寫入，且也非每個機種都有此需求",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "dqpm_7",
+        "title": "產出 MTBF 報告",
+        "category": "2. 文件與報告產出",
+        "evaluation": "高效益可開發",
+        "reason": "具備固定數學模型與查表標進。匯入 BOM 表即可一鍵產出預估結果。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "低",
+          "benefit_manpower": "N/A",
+          "benefit_time": "95%",
+          "benefit_cost": "N/A",
+          "error_rate": "大幅降低算式疲勞錯誤"
+        },
+        "tools": [
+          {
+            "name": "1.BOM tool (TK)",
+            "benefit": "自動化串接零件",
+            "status": "已上線",
+            "usage": "",
+            "progress": [],
+            "attachments": []
+          },
+          {
+            "name": "2.MTBF 報告合併及制定版面 (TK)",
+            "benefit": "自動化串接零件",
+            "status": "開發中",
+            "usage": "",
+            "progress": [],
+            "attachments": []
+          }
+        ]
+      },
+      {
+        "id": "dqpm_8",
+        "title": "DFMEA 支援",
+        "category": "2. 文件與報告產出",
+        "evaluation": "低效益",
+        "reason": "需求不高?!",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "dqpm_9",
+        "title": "產出 DVT Plan",
+        "category": "2. 文件與報告產出",
+        "evaluation": "高效益可開發",
+        "reason": "可採半自動化策略，由 DQPM 彈性勾選測試產出 Excel 後，透過 API 串接自動於 Jira 批次建立 Test Plan，免除人工逐一開單的苦力活。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": 0.8,
+          "benefit_cost": "N/A",
+          "error_rate": "解決 Ticket 開立遺漏"
+        },
+        "tools": []
+      },
+      {
+        "id": "dqpm_10",
+        "title": "更新異常追蹤資訊",
+        "category": "3. 異常與風險管理",
+        "evaluation": "高效益可開發",
+        "reason": "目前Jira的DVT Issue Tracking Board是否已達需求!?",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": 0.9,
+          "benefit_cost": "N/A",
+          "error_rate": "即時數據同步 100%"
+        },
+        "tools": []
+      }
+    ]
+  },
+  "LAB_ENG": {
+    "color": "#ffbb00",
+    "tasks": [
+      {
+        "id": "task_1775799003513",
+        "title": "ISSUE建立",
+        "category": "3. 異常與風險管理",
+        "evaluation": "半自動",
+        "reason": "Jira上某些欄位(Model Name)可直接連動，但有些欄位還是要人工判定(風險中高低的判斷)",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "eng_1",
+        "title": "DVT 測試執行與技轉",
+        "category": "1. 主要工作項目",
+        "evaluation": "維持人工",
+        "reason": "涉及硬體實體搬運、接線、機台操作與初步 debug。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "eng_2",
+        "title": "替代料驗證 (AAP)",
+        "category": "1. 主要工作項目",
+        "evaluation": "維持人工",
+        "reason": "需工程專業判斷與工程驗證，高度仰賴實體操作。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "eng_3",
+        "title": "測試治具設計採買",
+        "category": "1. 主要工作項目",
+        "evaluation": "維持人工",
+        "reason": "治具設計與廠商議價決策需人為判斷與溝通。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "eng_4",
+        "title": "人員教育訓練",
+        "category": "1. 主要工作項目",
+        "evaluation": "維持人工",
+        "reason": "經驗傳承與技術指導屬高度人際互動工作。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "eng_5",
+        "title": "測試文件審核 (DVT Plan/QA Report)",
+        "category": "1. 主要工作項目",
+        "evaluation": "低效益",
+        "reason": "若前面DVT Plan/QA Report已自動化完成(就不會有人為疏失填錯)，理論上這部分應可省略",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "eng_6",
+        "title": "法規更新",
+        "category": "2. 文件與報告產出",
+        "evaluation": "半自動",
+        "reason": "確認法規是否有新版可以透過自動化 ",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": "40%",
+          "benefit_cost": "N/A",
+          "error_rate": "降低法規更新斷層"
+        },
+        "tools": [
+          {
+            "name": "1.DQA法規Checker(Gino)",
+            "benefit": "即時把關法規",
+            "status": "待開始",
+            "usage": "",
+            "progress": [],
+            "attachments": []
+          }
+        ]
+      },
+      {
+        "id": "eng_7",
+        "title": "法規研讀",
+        "category": "2. 文件與報告產出",
+        "evaluation": "半自動",
+        "reason": "法規研讀可藉由爬蟲工具加快理解 ",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": 0.5,
+          "benefit_cost": "N/A",
+          "error_rate": "降低法規更新斷層"
+        },
+        "tools": [
+          {
+            "name": "2.文章爬蟲工具(TK)",
+            "benefit": "加速研讀",
+            "status": "待開始",
+            "usage": "",
+            "progress": [],
+            "attachments": []
+          }
+        ]
+      },
+      {
+        "id": "eng_8",
+        "title": "測試 SOP 新增或修改",
+        "category": "2. 文件與報告產出",
+        "evaluation": "低效益",
+        "reason": "SOP 邏輯撰寫自動化，但後續還須人工再次確認細節，初步看自動化效益低。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "eng_9",
+        "title": "Jira/測試資料整理",
+        "category": "2. 文件與報告產出",
+        "evaluation": "高效益可開發",
+        "reason": "建立自動化工具以利這些需重複的取出圖片、重新命名以及將Excel檔拉成圖表的作業。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": "1小時->10分鐘/week",
+          "benefit_cost": "N/A",
+          "error_rate": "防呆消除複製貼上錯誤"
+        },
+        "tools": [
+          {
+            "name": "1.BatchRenameTool (Anna)",
+            "benefit": "測試照片批次重新命名與分類",
+            "status": "開發中",
+            "usage": "",
+            "progress": [],
+            "attachments": []
+          },
+          {
+            "name": "2.WordImageExtractor (Anna)",
+            "benefit": "能夠批次將Profile文件(Word)中第一張圖取出",
+            "status": "開發中",
+            "usage": "",
+            "progress": [],
+            "attachments": []
+          },
+          {
+            "name": "3.ChamberCurvePlotter (Anna)",
+            "benefit": "將Chamber Excel 數據轉成固定格式的圖片",
+            "status": "開發中",
+            "usage": "",
+            "progress": [],
+            "attachments": []
+          }
+        ]
+      },
+      {
+        "id": "eng_10",
+        "title": "Jira/測試資料上傳",
+        "category": "2. 文件與報告產出",
+        "evaluation": "高效益可開發",
+        "reason": "繁瑣的 log 打包上傳與系統狀態更新動作，可開發測試機台腳本自動更新 Ticket。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": "1小時->5min/week",
+          "benefit_cost": "N/A",
+          "error_rate": "降低人為拖延與遺漏上傳"
+        },
+        "tools": [
+          {
+            "name": "jira_uploadfile (Anna)",
+            "benefit": "自動將檔案依照需求順序上傳Jira",
+            "status": "開發中",
+            "usage": "可自動化從批次選取的S&V Profile Word 文件中提取出第一張圖片，並自動命名程所需檔案",
+            "progress": [],
+            "attachments": []
+          }
+        ]
+      },
+      {
+        "id": "eng_11",
+        "title": "ISSUE失效追蹤",
+        "category": "3. 異常與風險管理",
+        "evaluation": "維持人工",
+        "reason": "需要工程專業判斷、風險評估與RD進行溝通。\r\r\n抓過往ISSUE資料(資料庫)，但判斷時，可以藉由程式協助輔助判斷。\r\r\n讓RD可以藉由這系統去查詢過往的ISSUE與設計變更。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      }
+    ]
+  },
+  "LAB_TA": {
+    "color": "#ff0055",
+    "tasks": [
+      {
+        "id": "ta_1",
+        "title": "執行測試",
+        "category": "1. 主要工作項目",
+        "evaluation": "維持人工",
+        "reason": "實體機台操作、環境架設與現場溝通協調。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "ta_2",
+        "title": "協助安排測試資源 (含外測)",
+        "category": "1. 主要工作項目",
+        "evaluation": "半自動",
+        "reason": "現場突發狀況變數多，全自動排程不切實際，建議維持半自動輔助即可。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": 0.55,
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "ta_3",
+        "title": "測試 SOP (外測需求)",
+        "category": "2. 文件與報告產出",
+        "evaluation": "維持人工",
+        "reason": "針對外部實驗室的客製化溝通與文件產出，需人工處理。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "ta_4",
+        "title": "測試數據整理與提供 (For Lab Eng.)",
+        "category": "2. 文件與報告產出",
+        "evaluation": "高效益可開發",
+        "reason": "同LAB ENGINEERING   Jira/測試資料整理",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": "30min->5min/week",
+          "benefit_cost": "N/A",
+          "error_rate": "消除手動Keyin錯誤"
+        },
+        "tools": [
+          {
+            "name": "1.Folder_create_S&V",
+            "benefit": "選好後法規後直接命名產出所有需要的資料夾",
+            "status": "已上線",
+            "usage": "自動化建立符合測試法規的測試資料夾結構，減少手動建立的時間與錯誤率。",
+            "progress": [],
+            "attachments": [
+              {
+                "url": "/uploads/1774506145669_folder_generator.exe",
+                "filename": "folder_generator.exe",
+                "type": "file"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ta_5",
+        "title": "回報測試狀態&異常回報",
+        "category": "3. 異常與風險管理",
+        "evaluation": "低效益",
+        "reason": "實體異常排除需人力。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "ta_6",
+        "title": "設備：保養維修統計管制",
+        "category": "4. 維運與管制",
+        "evaluation": "高效益可開發",
+        "reason": "已導入自動化儀表板控管，可即時追蹤設備健康度。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "低",
+          "benefit_manpower": "N/A",
+          "benefit_time": "80%",
+          "benefit_cost": "N/A",
+          "error_rate": "100% 掌握過保異常"
+        },
+        "tools": [
+          {
+            "name": "1.設備儀錶板 (Kevin)",
+            "benefit": "追蹤維運現況",
+            "status": "開發中",
+            "usage": "",
+            "progress": [],
+            "attachments": [
+              {
+                "type": "link",
+                "url": "https://equipmentsys-zwznj86u.manus.space/",
+                "filename": "設備管理系統"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ta_7",
+        "title": "治具：治具盤點整合管制",
+        "category": "4. 維運與管制",
+        "evaluation": "高效益可開發",
+        "reason": "類別建檔系統化，可透過數據庫自動推算消耗頻率，作為次年採購預算的精準評估依據。",
+        "status": "automated",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "中",
+          "benefit_manpower": "N/A",
+          "benefit_time": 0.6,
+          "benefit_cost": "N/A",
+          "error_rate": "財務預算精準度提高"
+        },
+        "tools": []
+      },
+      {
+        "id": "ta_8",
+        "title": "TAF：固定文件產出",
+        "category": "4. 維運與管制",
+        "evaluation": "低效益",
+        "reason": "每年文件內容差異不大，僅需替換設備與校驗時間，自動化開發優先度與整體效益較低。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      },
+      {
+        "id": "ta_9",
+        "title": "排程、環安與校驗等統計稽核管制",
+        "category": "4. 維運與管制",
+        "evaluation": "維持人工",
+        "reason": "涉及實體環境的安全稽核、人力協調與報備流程，需維持人工介入。",
+        "status": "manual",
+        "roi_score": "low",
+        "type": "new",
+        "roi_analysis": {
+          "cost": "N/A",
+          "benefit_manpower": "N/A",
+          "benefit_time": "N/A",
+          "benefit_cost": "N/A",
+          "error_rate": "N/A"
+        },
+        "tools": []
+      }
+    ]
+  }
+}
